@@ -1,0 +1,15 @@
+palworld
+palworld-windows
+palworld-offline
+palworld-tool
+palworld-server-windows
+palworld-server-offline
+palworld-server-tool
+dedicated-server
+server-manager
+palworld-tools
+palworld-save-editor
+palworld-config-editor
+palworld-profile-manager
+palworld-server-manager
+palworld-server-manager-windows
